@@ -236,6 +236,19 @@ HARDEST_MAZE = [
     [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
 ]
 
+# Far-end evaluation split (BFS dist 12-15 cells = 48-60m, 18/45 = 40% of goals, matching BIG_MAZE_EVAL's 40% ratio).
+HARDEST_MAZE_EVAL = [
+    [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+    [1, R, 0, 0, 0, 1, 0, 0, 0, G, G, 1],
+    [1, 0, 1, 1, 0, 1, 0, 1, G, 1, G, 1],
+    [1, 0, 0, 0, 0, 0, 0, 1, G, G, G, 1],
+    [1, 0, 1, 1, 1, 1, 0, 1, 1, 1, G, 1],
+    [1, 0, 0, 1, G, 1, 0, 0, 0, G, G, 1],
+    [1, 1, 0, 1, G, 1, 0, 1, G, 1, 1, 1],
+    [1, 0, 0, 1, G, G, 0, 1, G, G, G, 1],
+    [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+]
+
 MAZE_LAYOUTS = {
     "u_maze": U_MAZE,
     "u_maze_eval": U_MAZE_EVAL,
@@ -261,6 +274,7 @@ MAZE_LAYOUTS = {
     "big_maze": BIG_MAZE,
     "big_maze_eval": BIG_MAZE_EVAL,
     "hardest_maze": HARDEST_MAZE,
+    "hardest_maze_eval": HARDEST_MAZE_EVAL,
 }
 
 
