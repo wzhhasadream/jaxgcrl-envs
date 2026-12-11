@@ -1,0 +1,9 @@
+jaxgcrl-envs bundles and maintains standalone JAX/Brax/MJX environments
+adapted from the following Apache-2.0 open-source projects:
+
+- MichalBortkiewicz/JaxGCRL (https://github.com/MichalBortkiewicz/JaxGCRL)
+  Base modern Brax environment ports, assets, AntBallMaze, and Pusher2.
+
+- wang-kevin3290/scaling-crl (https://github.com/wang-kevin3290/scaling-crl)
+  Extended AntMaze layouts (u2..u7 mazes and *_eval variants),
+  AntMazeGeneralization, and parameterized ArmGrasp noise levels.

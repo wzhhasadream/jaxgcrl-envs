@@ -1,0 +1,27 @@
+[project]
+name = "jaxgcrl-envs"
+version = "0.1.0"
+description = "Standalone JAX/Brax/MJX goal-conditioned RL environments from JaxGCRL and scaling-crl"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = [
+    "jax",
+    "brax>=0.12",
+    "mujoco>=3.2",
+    "mujoco-mjx>=3.2",
+]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["jaxgcrl_envs*"]
+
+[tool.setuptools.package-data]
+"jaxgcrl_envs.envs" = [
+    "assets/*.xml",
+    "assets/franka_emika_panda/*",
+    "assets/franka_emika_panda/assets/*",
+]
